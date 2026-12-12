@@ -1,0 +1,12 @@
+house/kitchen/services/KettleService.class
+house/kitchen/requests/KettleRequest.class
+house/kitchen/repositories/KettleRepository.class
+house/kitchen/services/EmailService.class
+house/kitchen/entities/KettleState.class
+house/kitchen/events/KettleBoiledEvent.class
+house/kitchen/responses/KettleResponse.class
+house/kitchen/KitchenApplication.class
+house/kitchen/services/KettleEventConsumer.class
+house/kitchen/entities/Kettle.class
+house/kitchen/controllers/KettleController.class
+house/kitchen/services/KettleEventProducer.class

@@ -1,0 +1,12 @@
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/KitchenApplication.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/controllers/KettleController.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/entities/Kettle.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/entities/KettleState.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/events/KettleBoiledEvent.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/repositories/KettleRepository.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/requests/KettleRequest.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/responses/KettleResponse.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/services/EmailService.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/services/KettleEventConsumer.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/services/KettleEventProducer.java
+/Users/artyom/Downloads/kitchen/src/main/java/house/kitchen/services/KettleService.java

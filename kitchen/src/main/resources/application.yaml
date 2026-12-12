@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: kitchen
+  datasource:
+    url: jdbc:postgresql://localhost:5432/kitchen
+    username: kitchen_user
+    password: kitchen_pass
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
+      properties:
+        spring.json.add.type.headers: false
+    consumer:
+      group-id: kitchen-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JacksonJsonDeserializer
+      properties:
+        spring.json.trusted.packages: "house.kitchen.*"
+
+  mail:
+    host: smtp.yandex.ru
+    port: 465
+    username: autoboxvoicov@yandex.ru
+    password: qmwdeyxkavlyhrzr
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+management:
+  otlp:
+    metrics:
+      export:
+        enabled: false
